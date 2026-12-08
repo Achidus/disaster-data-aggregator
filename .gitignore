@@ -1,0 +1,19 @@
+# Environment dan credentials
+.env
+.env.*
+!.env.example
+.env.scheduler
+
+# Python
+venv/
+__pycache__/
+*.py[cod]
+
+# macOS
+.DS_Store
+
+# Dataset mentah
+datasets/raw/
+notebooks/datasets/
+*.save
+.ipynb_checkpoints/

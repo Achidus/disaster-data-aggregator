@@ -1,0 +1,12 @@
+metric,value,unit
+Sequential average,2.435042,seconds
+Sequential standard deviation,0.270176,seconds
+Parallel makespan average,1.900404,seconds
+Parallel makespan standard deviation,0.108723,seconds
+Parallel wall time average,1.913185,seconds
+Speedup based on makespan,1.2813,times
+Speedup based on wall time,1.2728,times
+Efficiency based on makespan,42.71,percent
+Efficiency based on wall time,42.43,percent
+Time reduction based on makespan,21.96,percent
+Time reduction based on wall time,21.43,percent

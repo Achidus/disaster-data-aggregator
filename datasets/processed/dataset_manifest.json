@@ -1,0 +1,98 @@
+{
+  "project": "Disaster Data Aggregator",
+  "created_at_utc": "2026-12-06T02:19:40.111398+00:00",
+  "status": "success",
+  "integration_note": "Dataset disimpan terpisah. NASA berisi deteksi hotspot, BNPB berisi rekap kejadian provinsi-tahun, dan BMKG berisi pengamatan iklim bulanan per stasiun. Jangan menggabungkan baris secara langsung karena granularitas dan unit analisis berbeda.",
+  "datasets": [
+    {
+      "source": "NASA FIRMS",
+      "file": "datasets/processed/nasa_hotspot_2024_2025.csv",
+      "description": "Deteksi hotspot satelit pada tingkat observasi/titik.",
+      "row_count": 200241,
+      "column_count": 19,
+      "columns": [
+        "source",
+        "event_date",
+        "year",
+        "acq_time_utc",
+        "latitude",
+        "longitude",
+        "frp",
+        "confidence",
+        "satellite",
+        "instrument",
+        "daynight",
+        "source_file",
+        "acq_date",
+        "bright_ti4",
+        "scan",
+        "track",
+        "acq_time",
+        "version",
+        "bright_ti5"
+      ],
+      "file_size_bytes": 27906079,
+      "period_start": "2024-01-01 00:00:00",
+      "period_end": "2025-12-31 00:00:00",
+      "rows_per_year": {
+        "2024": 104186,
+        "2025": 96055
+      }
+    },
+    {
+      "source": "BNPB",
+      "file": "datasets/processed/bnpb_karhutla_2024_2025.csv",
+      "description": "Rekap kejadian karhutla pada tingkat provinsi dan tahun.",
+      "row_count": 76,
+      "column_count": 7,
+      "columns": [
+        "tahun",
+        "kode_wilayah_provinsi",
+        "provinsi",
+        "latitude_provinsi",
+        "longitude_provinsi",
+        "jumlah_kejadian_karhutla",
+        "sumber_data"
+      ],
+      "file_size_bytes": 3593
+    },
+    {
+      "source": "BMKG",
+      "file": "datasets/processed/bmkg_96615_2025.csv",
+      "description": "Pengamatan iklim bulanan pada tingkat stasiun.",
+      "row_count": 13,
+      "column_count": 22,
+      "columns": [
+        "source",
+        "station_id",
+        "station_name",
+        "province",
+        "district",
+        "latitude",
+        "longitude",
+        "elevation_m",
+        "period",
+        "year",
+        "month",
+        "temperature_avg_c",
+        "sunshine_duration_avg_hours",
+        "temperature_max_c",
+        "temperature_min_c",
+        "source_file",
+        "relative_humidity_avg_pct",
+        "rainfall_mm",
+        "wind_speed_avg_ms",
+        "prevailing_wind_direction",
+        "wind_direction_at_max_speed",
+        "wind_speed_max_ms"
+      ],
+      "file_size_bytes": 2986,
+      "period_start": "2024-12-01 00:00:00",
+      "period_end": "2025-12-01 00:00:00",
+      "rows_per_year": {
+        "2024": 1,
+        "2025": 12
+      }
+    }
+  ]
+}

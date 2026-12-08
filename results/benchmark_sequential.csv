@@ -1,0 +1,4 @@
+source,script,duration_seconds
+NASA,etl_nasa.py,2.272167
+BNPB,etl_bnpb.py,0.49026
+BMKG,etl_bmkg.py,0.587536
